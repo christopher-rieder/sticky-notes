@@ -1,0 +1,143 @@
+.card {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(72, 57, 38, 0.16);
+  border-radius: 28px;
+  background: rgba(255, 250, 238, 0.78);
+  box-shadow: 0 18px 60px rgba(63, 46, 26, 0.12);
+  backdrop-filter: blur(14px);
+  padding: 22px 24px 20px;
+
+  h2 {
+    margin: 0;
+    font-size: 1.15rem;
+  }
+
+  p {
+    margin: 8px 0 18px;
+    color: var(--ink-soft);
+  }
+}
+
+.metrics {
+  margin-top: 18px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.field {
+  display: grid;
+  gap: 8px;
+
+  span {
+    font-size: 0.84rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: rgba(72, 57, 38, 0.74);
+  }
+
+  input {
+    width: 100%;
+    border: 1px solid rgba(72, 57, 38, 0.14);
+    border-radius: 14px;
+    padding: 12px 14px;
+    font: inherit;
+    color: var(--ink);
+    background: rgba(255, 255, 255, 0.84);
+    box-sizing: border-box;
+
+    &:focus-visible {
+      outline: 2px solid rgba(211, 116, 43, 0.8);
+      outline-offset: 2px;
+    }
+  }
+}
+
+.metricPill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.64);
+  border: 1px solid rgba(72, 57, 38, 0.1);
+  font-size: 0.92rem;
+  color: var(--ink-soft);
+
+  strong {
+    color: var(--ink);
+  }
+}
+
+.footer {
+  margin-top: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.hint {
+  max-width: 40ch;
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+}
+
+.secondaryButton {
+  border: 1px solid rgba(156, 67, 38, 0.24);
+  border-radius: 14px;
+  padding: 13px 18px;
+  font: inherit;
+  font-weight: 700;
+  color: #7d4524;
+  background: rgba(255, 248, 238, 0.94);
+  cursor: pointer;
+  box-shadow: 0 10px 20px rgba(120, 88, 46, 0.08);
+
+  &:focus-visible {
+    outline: 2px solid rgba(211, 116, 43, 0.8);
+    outline-offset: 2px;
+  }
+}
+
+.submitButton {
+  border: none;
+  border-radius: 14px;
+  padding: 13px 18px;
+  font: inherit;
+  font-weight: 700;
+  color: #fff8ec;
+  background: linear-gradient(135deg, #d3742b, #9c4326);
+  cursor: pointer;
+  box-shadow: 0 12px 26px rgba(156, 67, 38, 0.28);
+
+  &:focus-visible {
+    outline: 2px solid rgba(211, 116, 43, 0.8);
+    outline-offset: 2px;
+  }
+}
+
+@media (max-width: 920px) {
+  .formGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
