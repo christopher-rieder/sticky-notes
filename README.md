@@ -7,7 +7,7 @@ A React + TypeScript + Vite application for creating and managing sticky notes o
 - **Create Notes** - Specify position (x, y) and dimensions (width, height) when creating notes
 - **Drag & Resize** - Drag notes from anywhere; resize from any corner (NW, NE, SW, SE)
 - **Auto-Expand Canvas** - Canvas grows automatically when notes are created near edges
-- **Color Customization** - 6 note colors: yellow, blue, green, orange, purple, pink
+- **Color Customization** - 6 note colors: sun (yellow), coral (orange), sand, mint (green), sky (blue), blush (pink)
 - **Drag to Delete** - Drag notes to the trash zone to remove them
 - **Persistent State** - Board state saves automatically to localStorage
 
@@ -36,6 +36,12 @@ npm run preview
 
 # Run linter
 npm run lint
+
+# Run tests
+npm test
+
+# Run tests in watch mode
+npm run test:watch
 ```
 
 ## Architecture
